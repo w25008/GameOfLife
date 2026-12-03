@@ -1,8 +1,8 @@
 # GameOfLife
 
-This is one of my school project, a Java version of Conway's Game of Life.
+This is a small Java project I made for school. I wanted to see if I could turn the rules of Conway’s Game of Life into a program and watch the board change one step at a time. I’m still learning Java, and small projects like this help me try out what I learn.
 
-これは私の学校の課題の一つで、コンウェイのライフゲームのJava版です。
+学校の課題で、Javaを使って小さなライフゲームを作ってみました。ルールをプログラムにして、マスの並びがどう変わるかを画面で見られるようにしました。まだJavaを勉強中で、小さなものを作りながら、学んだことを試しています。
 
 Credit to the original inventor: Cambridge mathematician John Conway.
 
